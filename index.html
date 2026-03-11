@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Філіжанка — Кав’ярня у Бердичеві</title>
+    <meta name="description" content="Затишне кафе з атмосферою європейської кав’ярні у самому центрі Бердичева. Найкраща кава, десерти та венські вафлі.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CDN (for utility classes) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#F5F2ED] text-[#2C1B18] font-sans antialiased">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2 group">
+                <div id="nav-logo-bg" class="p-2 rounded-full transition-colors duration-300 bg-[#F5F2ED] text-[#2C1B18]">
+                    <i data-lucide="coffee" class="w-6 h-6"></i>
+                </div>
+                <span id="nav-logo-text" class="text-2xl font-serif font-bold tracking-tight transition-colors duration-300 text-white">
+                    Філіжанка
+                </span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="nav-link text-white text-sm font-medium uppercase tracking-widest hover:text-[#C5A059] transition-colors duration-300">Про нас</a>
+                <a href="#menu" class="nav-link text-white text-sm font-medium uppercase tracking-widest hover:text-[#C5A059] transition-colors duration-300">Меню</a>
+                <a href="#gallery" class="nav-link text-white text-sm font-medium uppercase tracking-widest hover:text-[#C5A059] transition-colors duration-300">Галерея</a>
+                <a href="#reviews" class="nav-link text-white text-sm font-medium uppercase tracking-widest hover:text-[#C5A059] transition-colors duration-300">Відгуки</a>
+                <a href="#contacts" class="nav-link text-white text-sm font-medium uppercase tracking-widest hover:text-[#C5A059] transition-colors duration-300">Контакти</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-toggle" class="md:hidden p-2 text-white transition-colors duration-300">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-[#F5F2ED] shadow-xl py-8 flex-col items-center gap-6 md:hidden">
+            <a href="#about" class="mobile-nav-link text-lg font-serif font-medium text-[#2C1B18] hover:text-[#C5A059] transition-colors">Про нас</a>
+            <a href="#menu" class="mobile-nav-link text-lg font-serif font-medium text-[#2C1B18] hover:text-[#C5A059] transition-colors">Меню</a>
+            <a href="#gallery" class="mobile-nav-link text-lg font-serif font-medium text-[#2C1B18] hover:text-[#C5A059] transition-colors">Галерея</a>
+            <a href="#reviews" class="mobile-nav-link text-lg font-serif font-medium text-[#2C1B18] hover:text-[#C5A059] transition-colors">Відгуки</a>
+            <a href="#contacts" class="mobile-nav-link text-lg font-serif font-medium text-[#2C1B18] hover:text-[#C5A059] transition-colors">Контакти</a>
+            <a href="https://www.instagram.com/filizhanka.berdychiv/reels/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link text-lg font-serif font-medium text-[#C5A059] hover:text-[#2C1B18] transition-colors flex items-center gap-2">
+                <i data-lucide="instagram" class="w-5 h-5"></i> Instagram
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0 z-0 parallax-container">
+            <div class="absolute inset-0 bg-black/50 z-10"></div>
+            <img src="./images/hero.jpg" alt="Coffee Background" class="w-full h-full object-cover parallax-img" onerror="this.src='https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&q=80&w=2000'">
+        </div>
+
+        <div class="relative z-20 text-center px-6 max-w-4xl reveal">
+            <span class="inline-block px-4 py-1 bg-[#C5A059]/20 backdrop-blur-sm border border-[#C5A059]/30 rounded-full text-[#C5A059] text-xs font-bold uppercase tracking-[0.3em] mb-6">
+                Відчуйте справжній смак
+            </span>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl text-white font-serif font-bold leading-tight mb-6">
+                Філіжанка — аромат кави у серці Бердичева 
+            </h1>
+            <p class="text-lg md:text-xl text-white/80 font-light max-w-2xl mx-auto mb-10">
+                Затишне кафе з атмосферою європейської кав’ярні, де кожен ковток — це маленька подорож.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#menu" class="w-full sm:w-auto px-8 py-4 bg-[#C5A059] text-white rounded-full font-bold uppercase tracking-widest hover:bg-white hover:text-[#2C1B18] transition-all duration-300 transform hover:scale-105">
+                    Переглянути меню
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 text-white/50 flex flex-col items-center gap-2 animate-bounce">
+            <span class="text-[10px] uppercase tracking-[0.2em]">Гортайте вниз</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-white/50 to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-[#F5F2ED]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative reveal-left">
+                <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="./images/Photo.jpg" alt="Cafe Interior" class="w-full h-auto" onerror="this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1000'">
+                </div>
+                <div class="absolute -bottom-8 -right-8 w-64 h-64 bg-[#C5A059]/10 rounded-2xl -z-0 hidden lg:block"></div>
+            </div>
+
+            <div class="reveal-right">
+                <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Наша історія</span>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-[#2C1B18] mb-8 leading-tight">
+                    Філіжанка — одна з найзатишніших кав’ярень Бердичева
+                </h2>
+                <p class="text-[#4B3621] leading-relaxed mb-8 text-lg">
+                    Розташована у самому центрі міста, наша кав'ярня поєднує в собі традиції європейської культури споживання кави та щиру українську гостинність. Ми створили простір, де час уповільнюється.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-8 mb-10">
+                    <div class="flex flex-col gap-2">
+                        <div class="flex items-center gap-3 text-[#C5A059]">
+                            <i data-lucide="coffee" class="w-5 h-5"></i>
+                            <span class="font-serif font-bold text-xl">Ароматна кава</span>
+                        </div>
+                        <p class="text-sm text-[#4B3621]/70">Відбірні зерна та майстерність бариста.</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <div class="flex items-center gap-3 text-[#C5A059]">
+                            <i data-lucide="cake" class="w-5 h-5"></i>
+                            <span class="font-serif font-bold text-xl">Десерти</span>
+                        </div>
+                        <p class="text-sm text-[#4B3621]/70">Вишукані солодощі на будь-який смак.</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <div class="flex items-center gap-3 text-[#C5A059]">
+                            <i data-lucide="utensils-crossed" class="w-5 h-5"></i>
+                            <span class="font-serif font-bold text-xl">Венські вафлі</span>
+                        </div>
+                        <p class="text-sm text-[#4B3621]/70">Наша особлива гордість та любов.</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <div class="flex items-center gap-3 text-[#C5A059]">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                            <span class="font-serif font-bold text-xl">Атмосфера</span>
+                        </div>
+                        <p class="text-sm text-[#4B3621]/70">Ідеально для зустрічей та відпочинку.</p>
+                    </div>
+                </div>
+
+                <div class="p-6 bg-[#2C1B18] text-[#F5F2ED] rounded-2xl">
+                    <p class="italic font-serif text-lg mb-2">"Це ідеальне місце для зустрічей з друзями, романтичних побачень та спокійного відпочинку за чашкою кави."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 px-6 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 reveal">
+                <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Наше Меню</span>
+                <h2 class="text-4xl md:text-6xl font-serif font-bold text-[#2C1B18] mb-4">Смакуйте найкраще</h2>
+                <div class="w-24 h-1 bg-[#C5A059] mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12" id="menu-container">
+                <!-- Menu categories will be injected here by script.js -->
+            </div>
+
+            <div class="mt-20 text-center reveal">
+                <p class="text-[#4B3621]/60 mb-8 max-w-xl mx-auto">
+                    * Ціни вказані станом на березень 2026 року. Будь ласка, уточнюйте актуальну вартість у персоналу.
+                </p>
+                <button onclick="window.print()" class="px-10 py-4 border-2 border-[#2C1B18] text-[#2C1B18] rounded-full font-bold uppercase tracking-widest hover:bg-[#2C1B18] hover:text-[#F5F2ED] transition-all duration-300">
+                    Завантажити повне меню (PDF)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="py-24 px-6 bg-[#2C1B18] text-[#F5F2ED] overflow-hidden relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center relative z-10">
+            <div class="reveal-left">
+                <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Чому обирають нас</span>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-8 leading-tight">
+                    Філіжанка — це більше, ніж просто кава
+                </h2>
+                
+                <div class="space-y-6 mb-12">
+                    <div class="flex items-center gap-4">
+                        <div class="w-6 h-6 rounded-full bg-[#C5A059]/20 flex items-center justify-center border border-[#C5A059]/50">
+                            <div class="w-2 h-2 rounded-full bg-[#C5A059]"></div>
+                        </div>
+                        <span class="text-lg text-[#F5F2ED]/80">Якісна кава свіжого обсмаження</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-6 h-6 rounded-full bg-[#C5A059]/20 flex items-center justify-center border border-[#C5A059]/50">
+                            <div class="w-2 h-2 rounded-full bg-[#C5A059]"></div>
+                        </div>
+                        <span class="text-lg text-[#F5F2ED]/80">Смачні десерти власного виробництва</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-6 h-6 rounded-full bg-[#C5A059]/20 flex items-center justify-center border border-[#C5A059]/50">
+                            <div class="w-2 h-2 rounded-full bg-[#C5A059]"></div>
+                        </div>
+                        <span class="text-lg text-[#F5F2ED]/80">Затишна атмосфера європейської кав'ярні</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-6 h-6 rounded-full bg-[#C5A059]/20 flex items-center justify-center border border-[#C5A059]/50">
+                            <div class="w-2 h-2 rounded-full bg-[#C5A059]"></div>
+                        </div>
+                        <span class="text-lg text-[#F5F2ED]/80">Розташування у самому центрі міста</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="flex justify-center mb-2"><i data-lucide="star" class="fill-[#C5A059] text-[#C5A059] w-6 h-6"></i></div>
+                        <div class="text-3xl font-serif font-bold text-[#C5A059] mb-1">4.7</div>
+                        <div class="text-[10px] uppercase tracking-widest text-[#F5F2ED]/50">Рейтинг Google</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex justify-center mb-2"><i data-lucide="quote" class="text-[#C5A059] w-6 h-6"></i></div>
+                        <div class="text-3xl font-serif font-bold text-[#C5A059] mb-1">420+</div>
+                        <div class="text-[10px] uppercase tracking-widest text-[#F5F2ED]/50">Відгуків</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex justify-center mb-2"><i data-lucide="clock" class="text-[#C5A059] w-6 h-6"></i></div>
+                        <div class="text-3xl font-serif font-bold text-[#C5A059] mb-1">10+</div>
+                        <div class="text-[10px] uppercase tracking-widest text-[#F5F2ED]/50">Років досвіду</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative reveal-right">
+                <div class="aspect-[4/5] rounded-[2rem] overflow-hidden border-8 border-white/5 shadow-2xl">
+                    <img src="./images/barista.jpg" alt="Barista working" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1497933321188-941f9ad36b12?auto=format&fit=crop&q=80&w=1000'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 px-6 bg-[#F5F2ED]">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 reveal">
+                <div>
+                    <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Візуальна насолода</span>
+                    <h2 class="text-4xl md:text-6xl font-serif font-bold text-[#2C1B18]">Галерея Філіжанки</h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-container">
+                <!-- Gallery items will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-6 bg-[#F5F2ED]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Відгуки клієнтів</span>
+                <h2 class="text-4xl md:text-6xl font-serif font-bold text-[#2C1B18] mb-4">Що про нас кажуть</h2>
+                <div class="w-24 h-1 bg-[#C5A059] mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8" id="reviews-container">
+                <!-- Reviews will be injected here -->
+            </div>
+
+            <div class="mt-16 text-center reveal">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <a href="https://www.google.com/maps/place/%D0%A4%D1%96%D0%BB%D1%96%D0%B6%D0%B0%D0%BD%D0%BA%D0%B0/@49.8974205,28.5768533,17z/data=!3m1!4b1!4m6!3m5!1s0x472cf97a1d3fac3b:0x1c0223290f40634a!8m2!3d49.8974205!4d28.5768533!16s%2Fg%2F11b7sppjzy?hl=uk&entry=ttu&g_ep=EgoyMDI2MDMwOC4wIKXMDSoASAFQAw%3D%3D" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="px-8 py-4 bg-[#C5A059] text-white rounded-full font-bold uppercase tracking-widest hover:bg-[#2C1B18] transition-all duration-300 flex items-center gap-2">
+                        Написати відгук <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.google.com/maps/place/%D0%A4%D1%96%D0%BB%D1%96%D0%B6%D0%B0%D0%BD%D0%BA%D0%B0/@49.8974205,28.5768533,17z/data=!3m1!4b1!4m6!3m5!1s0x472cf97a1d3fac3b:0x1c0223290f40634a!8m2!3d49.8974205!4d28.5768533!16s%2Fg%2F11b7sppjzy?hl=uk&entry=ttu&g_ep=EgoyMDI2MDMwOC4wIKXMDSoASAFQAw%3D%3D" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 text-[#C5A059] font-bold uppercase tracking-widest hover:underline">
+                        Більше відгуків на Google Maps <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div class="reveal-left">
+                    <span class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-4 block">Зв'яжіться з нами</span>
+                    <h2 class="text-4xl md:text-6xl font-serif font-bold text-[#2C1B18] mb-10">Чекаємо на вас</h2>
+                    
+                    <div class="space-y-8 mb-12">
+                        <div class="flex items-start gap-6">
+                            <div class="p-4 bg-[#F5F2ED] rounded-2xl text-[#C5A059]">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-xl text-[#2C1B18] mb-1">Адреса</h4>
+                                <p class="text-[#4B3621]">вулиця Європейська, 26<br>Бердичів, Житомирська область, 13300</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-6">
+                            <div class="p-4 bg-[#F5F2ED] rounded-2xl text-[#C5A059]">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-xl text-[#2C1B18] mb-1">Графік роботи</h4>
+                                <p class="text-[#4B3621]">Щодня: 08:30 – 20:30</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/filizhanka.berdychiv/reels/" target="_blank" rel="noopener noreferrer" class="p-4 bg-[#2C1B18] text-[#F5F2ED] rounded-full hover:bg-[#C5A059] transition-colors">
+                            <i data-lucide="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="p-4 bg-[#2C1B18] text-[#F5F2ED] rounded-full hover:bg-[#C5A059] transition-colors">
+                            <i data-lucide="facebook" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="h-[500px] w-full rounded-3xl overflow-hidden shadow-2xl border-4 border-[#F5F2ED] reveal-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2551.272147654124!2d28.57427838701986!3d49.89742047149596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x472cf97a1d3fac3b%3A0x1c0223290f40634a!2z0KTQuNC70LjQttCw0L3QutCw!5e0!3m2!1suk!2sua!4v1710000000000!5m2!1suk!2sua" width="100%" height="100%" style="border: 0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#2C1B18] text-[#F5F2ED] py-16 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="flex items-center gap-2">
+                <i data-lucide="coffee" class="w-8 h-8 text-[#C5A059]"></i>
+                <span class="text-3xl font-serif font-bold tracking-tight">Філіжанка</span>
+            </div>
+            
+            <div class="flex gap-8 text-sm uppercase tracking-widest font-medium text-[#F5F2ED]/60">
+                <a href="#about" class="hover:text-[#C5A059] transition-colors">Про нас</a>
+                <a href="#menu" class="hover:text-[#C5A059] transition-colors">Меню</a>
+                <a href="#gallery" class="hover:text-[#C5A059] transition-colors">Галерея</a>
+                <a href="#contacts" class="hover:text-[#C5A059] transition-colors">Контакти</a>
+                <a href="https://www.instagram.com/filizhanka.berdychiv/reels/" target="_blank" rel="noopener noreferrer" class="hover:text-[#C5A059] transition-colors flex items-center gap-1">
+                    <i data-lucide="instagram" class="w-4 h-4"></i> Instagram
+                </a>
+            </div>
+
+            <div class="text-[#F5F2ED]/40 text-xs text-center md:text-right">
+                <p>© 2026 Філіжанка. Всі права захищені.</p>
+                <p class="mt-1 italic">Аромат кави у вашому серці.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 hidden flex items-center justify-center p-4 md:p-10">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white hover:text-[#C5A059] transition-colors">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Fullscreen" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl">
+        <div id="lightbox-caption" class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/70 font-serif text-xl"></div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

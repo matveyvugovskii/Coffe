@@ -1,0 +1,133 @@
+/* Custom Styles for Філіжанка */
+
+:root {
+    --coffee-dark: #2C1B18;
+    --coffee-medium: #4B3621;
+    --coffee-light: #8B5E3C;
+    --cream: #F5F2ED;
+    --gold: #C5A059;
+}
+
+/* Typography */
+.font-serif {
+    font-family: "Cormorant Garamond", serif;
+}
+
+.font-sans {
+    font-family: "Inter", sans-serif;
+}
+
+/* Parallax Effect */
+.parallax-container {
+    perspective: 1px;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.parallax-img {
+    transform: translateZ(-1px) scale(2);
+    z-index: -1;
+}
+
+/* Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.8s ease-out;
+}
+
+.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Navbar Scrolled State */
+.nav-scrolled {
+    background-color: rgba(245, 242, 237, 0.95);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+}
+
+.nav-scrolled #nav-logo-bg {
+    background-color: var(--coffee-dark);
+    color: var(--cream);
+}
+
+.nav-scrolled #nav-logo-text {
+    color: var(--coffee-dark);
+}
+
+.nav-scrolled .nav-link {
+    color: var(--coffee-dark);
+}
+
+.nav-scrolled #mobile-menu-toggle {
+    color: var(--coffee-dark);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(139, 94, 60, 0.3);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(139, 94, 60, 0.5);
+}
+
+/* Print Styles */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #menu, #menu * {
+        visibility: visible;
+    }
+    #menu {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: white !important;
+    }
+    #menu button, #menu .absolute {
+        display: none !important;
+    }
+    .bg-cream\/50 {
+        background-color: white !important;
+        border: 1px solid #eee !important;
+    }
+    h2 {
+        font-size: 24pt !important;
+        margin-bottom: 20pt !important;
+    }
+    h3 {
+        font-size: 18pt !important;
+        margin-bottom: 10pt !important;
+    }
+}
